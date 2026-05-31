@@ -1,0 +1,27 @@
+{
+  "name": "io-skills",
+  "owner": {
+    "name": "OpenMatter-Network"
+  },
+  "metadata": {
+    "description": "Modular skills for Industrial-Organizational psychologists: personnel selection validation and the evaluation/audit of AI-based assessment, derived from authoritative professional standards.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "personnel-selection",
+      "source": "./personnel-selection",
+      "description": "Validating and using personnel selection procedures, per the SIOP/APA Principles (5th ed., 2018): work analysis, criterion/content/internal-structure validity, generalization, fairness, scoring decisions, reporting, administration, accommodations."
+    },
+    {
+      "name": "ai-personnel-assessment",
+      "source": "./ai-personnel-assessment",
+      "description": "Auditing AI/ML personnel assessments for fairness, bias, validity, and utility, using the 12-component psychological-audit framework of Landers & Behrend (2023), 'Auditing the AI Auditors.'"
+    },
+    {
+      "name": "ai-selection-legal-ethical",
+      "source": "./ai-selection-legal-ethical",
+      "description": "Evaluating AI-based selection tools against scientific, legal, and ethical standards (Uniform Guidelines, Title VII, APA Ethics Code), per Tippins, Oswald & McPhail (2021)."
+    }
+  ]
+}

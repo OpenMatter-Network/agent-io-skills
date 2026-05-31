@@ -1,0 +1,8 @@
+{
+  "name": "ai-personnel-assessment",
+  "description": "Skills for auditing AI/ML personnel assessments for fairness, bias, validity, and utility, based on Landers & Behrend (2023), 'Auditing the AI Auditors.'",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenMatter-Network"
+  }
+}

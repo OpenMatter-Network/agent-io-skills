@@ -1,0 +1,8 @@
+{
+  "name": "personnel-selection",
+  "description": "Modular skills for validating and using personnel selection procedures, derived from the SIOP/APA Principles for the Validation and Use of Personnel Selection Procedures (5th ed., 2018).",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenMatter-Network"
+  }
+}
