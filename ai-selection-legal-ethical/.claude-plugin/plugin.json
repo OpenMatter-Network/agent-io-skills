@@ -1,0 +1,8 @@
+{
+  "name": "ai-selection-legal-ethical",
+  "description": "Skills for evaluating AI-based personnel selection tools against scientific, legal, and ethical standards, based on Tippins, Oswald & McPhail (2021), 'Scientific, Legal, and Ethical Concerns About AI-Based Personnel Selection Tools.'",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenMatter-Network"
+  }
+}
