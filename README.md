@@ -40,7 +40,13 @@ installed).
 
 ## Installation
 
-In Claude Code, add this marketplace, then install whichever domains you want:
+These skills use the [agentskills.io](https://agentskills.io) `SKILL.md` format, so they load in any
+compatible runtime. Every skill is **knowledge-only** (`permissions: []`) — it adds domain guidance
+and requests no system access. `sources/` and the README files are documentation, not skills.
+
+### Claude Code (plugin marketplace)
+
+Add this marketplace, then install whichever domains you want:
 
 ```
 /plugin marketplace add OpenMatter-Network/agent-io-skills
@@ -49,10 +55,53 @@ In Claude Code, add this marketplace, then install whichever domains you want:
 /plugin install ai-selection-legal-ethical@io-skills
 ```
 
-Then `/plugin marketplace update io-skills` pulls future changes. (You can also use the
-non-interactive CLI: `claude plugin marketplace add OpenMatter-Network/agent-io-skills` and
+`/plugin marketplace update io-skills` pulls future changes. (Non-interactive CLI:
+`claude plugin marketplace add OpenMatter-Network/agent-io-skills` and
 `claude plugin install <name>@io-skills`.) Skills are discovered automatically and invoked by name or
-on demand; `sources/` and the README files are documentation and are not loaded as skills.
+on demand.
+
+### OpenClaw
+
+OpenClaw reads the same `SKILL.md` format and discovers a skill wherever a `SKILL.md` appears under a
+configured root (nested/grouped layouts are supported), so no conversion is needed.
+
+First configure your model provider and API key (one-time; the wizard writes
+`~/.openclaw/openclaw.json`):
+
+```
+openclaw onboard --install-daemon
+```
+
+Then install the skills with one of:
+
+```
+# A) Straight from GitHub — --global installs to ~/.openclaw/skills (visible to all agents)
+openclaw skills install git:OpenMatter-Network/agent-io-skills@main --global
+
+# B) From a local checkout
+git clone https://github.com/OpenMatter-Network/agent-io-skills
+openclaw skills install ./agent-io-skills --as io-skills
+```
+
+Or load the whole set at once by pointing a skills root at a clone — add to `~/.openclaw/openclaw.json`:
+
+```json5
+{ skills: { load: { extraDirs: ["~/path/to/agent-io-skills"] } } }
+```
+
+Scope which agents may use the skills with an allowlist in `openclaw.json`
+(`agents.list[].skills: ["criterion-related-validation", ...]`; a non-empty list is the final set,
+and does not merge with defaults). Note: OpenClaw prefers one-line `description`s under ~160
+characters for slash-command discovery — these skills carry longer, trigger-rich descriptions that
+load and work fine but show more text in the menu.
+
+### Other agentskills.io runtimes
+
+Because each skill carries the full agentskills.io frontmatter (`name`, `description`, `version`,
+`author`, `license`, `category`, `tags`, `permissions`) and a per-skill `README.md`, the skills also
+work with other compatible agents such as **ZeroClaw**, whose installs are registry-based
+(`zeroclaw skills audit <name>` then `zeroclaw skills install <name>`) — publish to the ZeroClaw
+Skills Hub or sideload into its local `skills/` directory.
 
 ## Design principles
 
