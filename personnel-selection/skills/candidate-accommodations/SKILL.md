@@ -10,6 +10,12 @@ description: >-
   accommodation", "disability accommodation", "modify a test", "extended time /
   Braille / screen reader", "construct-irrelevant barrier", "translate a test",
   "linguistic/cultural background", "ADA testing".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Candidate accommodations

@@ -11,6 +11,12 @@ description: >-
   AI assessment", "are the scores stable", "facial emotion recognition
   reliability", "machine-scored interview reliability", "test-retest for AI
   hiring", "verbosity confound".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI reliability (Concern 6)

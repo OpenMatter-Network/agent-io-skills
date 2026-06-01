@@ -8,6 +8,12 @@ description: >-
   coefficient alpha is and isn't appropriate, and validity of subscores.
   Triggers: "internal structure", "dimensionality", "factor analysis / CFA",
   "coefficient alpha", "is this scale unidimensional", "subscale validity".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Internal-structure validation

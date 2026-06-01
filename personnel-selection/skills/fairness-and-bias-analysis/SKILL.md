@@ -9,6 +9,12 @@ description: >-
   "adverse impact vs bias", "differential prediction", "predictive bias",
   "measurement bias", "DIF analysis", "is the test fair / biased", "subgroup
   differences", "item sensitivity review".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Fairness and bias analysis

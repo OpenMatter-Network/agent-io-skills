@@ -8,6 +8,12 @@ description: >-
   (criterion-related, content, internal structure, or generalization). Triggers:
   "plan a validation study", "which validation strategy", "do we need a local
   validity study", "scope a selection project", "justify a test for this job".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Validation planning

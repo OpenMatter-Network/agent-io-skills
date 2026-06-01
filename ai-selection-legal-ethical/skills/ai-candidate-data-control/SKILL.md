@@ -10,6 +10,12 @@ description: >-
   range of policy approaches. Triggers: "scraped social media hiring", "data
   outside applicant control", "facial appearance in hiring", "is it fair to use
   this data", "informed consent for AI hiring data", "online reputation scrubbing".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI candidate data control (Concern 8)

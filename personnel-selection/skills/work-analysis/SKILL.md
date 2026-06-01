@@ -7,6 +7,12 @@ description: >-
   competency modeling, and documenting results. Triggers: "job analysis",
   "work analysis", "define KSAOs/competencies", "competency model", "what should
   the test measure", "identify the criteria for this job", "SME workshop".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Analysis of work

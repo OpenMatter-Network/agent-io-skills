@@ -10,6 +10,12 @@ description: >-
   Triggers: "is this AI hiring tool fair/biased", "what does bias mean here",
   "algorithmic fairness", "disparate impact vs measurement bias in AI",
   "bias-variance tradeoff", "define fairness for the audit".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI fairness lenses

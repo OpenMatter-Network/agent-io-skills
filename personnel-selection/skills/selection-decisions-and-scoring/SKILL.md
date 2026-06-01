@@ -8,6 +8,12 @@ description: >-
   documentation each choice requires. Triggers: "cutoff score", "banding", "rank
   order vs cutoff", "compensatory vs multiple hurdle", "combine test scores",
   "set a passing score", "utility analysis", "expectancy chart", "norms".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Selection decisions and scoring

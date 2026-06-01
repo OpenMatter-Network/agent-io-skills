@@ -10,6 +10,12 @@ description: >-
   feature engineering", "k-fold vs holdout vs temporal validation", "NLP
   bag-of-words bias", "speech-to-text reliability", "how was the model refined",
   "stress test the algorithm for bias", "model development documentation".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI model-development audit (Components 3–5)

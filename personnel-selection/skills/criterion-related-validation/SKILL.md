@@ -10,6 +10,12 @@ description: >-
   combining predictors/criteria. Triggers: "criterion validity", "predictive/
   concurrent study", "validity coefficient", "correct for range restriction",
   "criterion measure", "is the test related to performance".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Criterion-related validation

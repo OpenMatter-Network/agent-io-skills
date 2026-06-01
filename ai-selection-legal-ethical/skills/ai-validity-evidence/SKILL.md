@@ -10,6 +10,12 @@ description: >-
   documentation requirements. Triggers: "what validity evidence does the AI tool
   need", "validate an algorithm", "content validation for AI", "R-squared as
   validity", "document AI validation", "is overall model fit enough".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI validity evidence (Concern 5)

@@ -11,6 +11,12 @@ description: >-
   "Uniform Guidelines and AI", "disparate impact algorithm", "OFCCP AI", "Illinois
   AI Video Interview Act / BIPA", "do we need to validate the algorithm",
   "adverse impact vs validity".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI selection: legal landscape

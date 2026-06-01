@@ -10,6 +10,12 @@ description: >-
   appropriate", "black box hiring model", "explainable AI selection", "ROC AUC
   confusion matrix", "how to evaluate a machine learning model", "compare ML to
   regression validity", "I-O psychologists machine learning training".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI methodology evaluation (Concern 4)
