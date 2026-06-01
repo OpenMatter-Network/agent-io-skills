@@ -10,6 +10,12 @@ description: >-
   tool need a job analysis", "is this algorithm job-related", "competency model
   vs job analysis for AI", "O*NET as job analysis", "job relevancy of scraped
   predictors", "Guardians job analysis".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI job analysis & job relevancy (Concerns 2–3)

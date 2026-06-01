@@ -9,6 +9,12 @@ description: >-
   evaluating content evidence. Triggers: "content validity", "content-based
   strategy", "work sample", "job knowledge test", "link test content to the job",
   "SME linkage ratings", "no criterion data available".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Content-based validation

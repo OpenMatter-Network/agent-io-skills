@@ -10,6 +10,12 @@ description: >-
   Triggers: "atheoretical predictors", "scraped data hiring", "why does this
   variable predict", "proxy variables in AI hiring", "is a correlation enough",
   "predictor with no rationale".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI predictors: theoretical basis (Concern 1)

@@ -11,6 +11,12 @@ description: >-
   models hiring", "algorithm updates after every administration", "how often
   revalidate AI", "norms updating", "grandparenting test scores", "candidates
   scored on different variables", "continuous validation".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI dynamic models & revalidation (Concern 7)

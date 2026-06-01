@@ -8,6 +8,12 @@ description: >-
   and limits on generalization. Triggers: "validity generalization", "use
   existing/meta-analytic evidence", "transport a study", "synthetic validity",
   "job component validity", "do we need a local study", "borrow validity".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Generalizing validity evidence

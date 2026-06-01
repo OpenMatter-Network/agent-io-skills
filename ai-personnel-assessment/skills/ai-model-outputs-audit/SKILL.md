@@ -11,6 +11,12 @@ description: >-
   reliability and validity", "subgroup differences in algorithm scores",
   "intersectional bias audit", "does the AI score predict performance", "adverse
   impact of the model outputs".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI model-outputs audit (Component 6)

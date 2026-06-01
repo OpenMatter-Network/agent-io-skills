@@ -10,6 +10,12 @@ description: >-
   manual", "test administration documentation", "test security", "candidate
   feedback", "retest policy", "reassessment", "data retention for test scores",
   "proctoring / unproctored internet testing".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Administration documentation

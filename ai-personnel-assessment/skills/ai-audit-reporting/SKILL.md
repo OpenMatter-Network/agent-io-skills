@@ -9,6 +9,12 @@ description: >-
   "release the bias audit results", "dual-audience audit report", "should we
   publish the audit", "auditor credibility statement", "communicate algorithm
   audit findings".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI audit reporting

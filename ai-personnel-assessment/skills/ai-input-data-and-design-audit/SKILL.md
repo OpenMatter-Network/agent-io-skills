@@ -10,6 +10,12 @@ description: >-
   "audit training data", "is the training sample representative", "ground truth
   validity", "why are these features predictors", "criterion definition in AI
   hiring", "range restriction in algorithm training data".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI input-data & model-design audit (Components 1–2)

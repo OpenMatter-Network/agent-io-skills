@@ -10,6 +10,12 @@ description: >-
   Triggers: "APA ethics AI hiring", "is it ethical to use this assessment",
   "informed consent assessment", "ethics code section 9", "psychologist
   responsibility AI selection", "implied consent job applicant".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI selection ethics (Concern 11)

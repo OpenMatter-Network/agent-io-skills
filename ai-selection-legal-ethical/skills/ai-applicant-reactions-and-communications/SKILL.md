@@ -10,6 +10,12 @@ description: >-
   "applicant perceptions video interview", "faking vs training interview", "what
   to tell rejected candidates", "explain AI hiring decision", "what to share with
   stakeholders about selection".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI applicant reactions & communications (Concerns 9–10)

@@ -7,6 +7,12 @@ description: >-
   about the work. Covers every required section and a reusable outline. Triggers:
   "technical report", "validation report", "document the validation study",
   "write up the validity study", "what goes in the validation report".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "personnel-selection"]
+permissions: []
 ---
 
 # Technical validation report

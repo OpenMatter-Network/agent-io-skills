@@ -9,6 +9,12 @@ description: >-
   "audit an AI hiring tool", "plan an algorithm audit", "bias audit scope",
   "internal vs external vs independent auditor", "formative vs summative audit",
   "NYC Local Law 144 bias audit", "what claims should the audit test".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI audit planning

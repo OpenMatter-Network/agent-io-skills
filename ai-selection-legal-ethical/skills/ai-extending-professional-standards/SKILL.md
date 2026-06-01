@@ -12,6 +12,12 @@ description: >-
   "extend the Principles to AI", "interpretive guidance for AI assessments",
   "what standards govern AI selection", "I-O psychologists role in AI hiring",
   "call to action AI selection".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # Extending professional standards (Call to Action)

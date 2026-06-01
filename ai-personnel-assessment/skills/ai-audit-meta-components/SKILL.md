@@ -11,6 +11,12 @@ description: >-
   differentials in algorithm design", "ethical standards conformance audit",
   "are the studies behind the claims valid", "research design integrity of an AI
   audit", "community participation in AI design".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI audit meta-components (Components 10–12)

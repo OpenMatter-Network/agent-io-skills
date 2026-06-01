@@ -11,6 +11,12 @@ description: >-
   marketing claims vs evidence", "candidate reactions to AI hiring", "applicant
   fairness perceptions", "false positive vs false negative impact", "what do
   regulators/public think", "transparency of AI hiring claims".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "auditing"]
+permissions: []
 ---
 
 # AI claims & stakeholder audit (Components 7–9)

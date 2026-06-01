@@ -10,6 +10,12 @@ description: >-
   "evaluate an AI hiring tool", "is this video-interview/game/social-media tool
   valid", "AI vs ML vs deep learning", "supervised vs unsupervised selection",
   "big data hiring", "what does this technology actually measure".
+version: "1.0.0"
+author: OpenMatter-Network
+license: MIT
+category: research
+tags: ["Community", "io-psychology", "ai-assessment", "legal-ethical"]
+permissions: []
 ---
 
 # AI selection: technologies, data, algorithms
